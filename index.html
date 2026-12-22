@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Data Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Data Manager</h1>
+        <p>Manage Your Student Records</p>
+    </header>
+
+    <main>
+
+        <section class="form-section">
+            <h2>Add New Student</h2>
+
+            <input type="text" id="studentName"
+                placeholder="Enter student name">
+
+            <input type="number" id="studentAge"
+                placeholder="Enter student age">
+
+            <input type="text" id="studentCourse"
+                placeholder="Enter course name">
+
+            <button id="addStudent">Add Student</button>
+        </section>
+
+        <section class="students-section">
+            <h2>Student Records</h2>
+
+            <div id="studentList"></div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
